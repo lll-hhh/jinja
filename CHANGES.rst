@@ -13,6 +13,9 @@ Unreleased
 -   Use modern packaging metadata with ``pyproject.toml`` instead of ``setup.cfg``.
     :pr:`1793`
 -   Use ``flit_core`` instead of ``setuptools`` as build backend.
+-   The Babel extractor includes translator comment tags in its output, so
+    Babel's ``--strip-comments`` option handles them consistently with Python
+    source files. :issue:`2288`
 
 
 Version 3.1.6
